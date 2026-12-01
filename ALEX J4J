@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ALEX J4J, juga dikenal sebagai alexadiaksa, adalah kreator konten TikTok yang berfokus pada Roblox dan komunitas Joestar.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#08090b">
+  <title>ALEX J4J (alexadiaksa) | Profil Kreator Roblox</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "ALEX J4J",
+      "alternateName": ["ALEXADIAKSA", "alexadiaksa"],
+      "description": "Kreator konten TikTok yang berfokus pada Roblox dan tergabung dalam komunitas Joestar.",
+      "sameAs": [
+        "https://www.tiktok.com/@alexadiaksa"
+      ]
+    }
+  }
+  </script>
+  <style>
+    :root { color-scheme: dark; --bg:#08090b; --line:#292d35; }
+    * { box-sizing:border-box }
+    body { margin:0; min-height:100vh; background:radial-gradient(ellipse at 50% -20%,#30343d 0%,#111318 38%,var(--bg) 72%); color:#f5f6f8; font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; }
+    main { width:min(900px,calc(100% - 32px)); margin:0 auto; padding:70px 0 36px; }
+    .card { border:1px solid var(--line); border-radius:26px; background:linear-gradient(145deg,rgba(26,29,35,.96),rgba(12,13,16,.98)); padding:clamp(26px,6vw,58px); box-shadow:0 28px 90px #0008; }
+    .eyebrow { color:#bfc4ce; letter-spacing:.24em; text-transform:uppercase; font-size:11px; font-weight:700; }
+    h1 { margin:15px 0 4px; font-size:clamp(42px,9vw,76px); line-height:1; letter-spacing:.045em; }
+    .handle { color:#b9bec8; font-size:18px; margin:12px 0 26px; }
+    .rule { height:1px; background:linear-gradient(90deg,#858b96,transparent); margin:28px 0; }
+    h2 { font-size:14px; letter-spacing:.16em; text-transform:uppercase; color:#d9dce2; margin:0 0 12px; }
+    p { color:#c4c8d0; margin:0; max-width:680px; }
+    .tags { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+    .tag { border:1px solid #454b56; border-radius:999px; padding:7px 13px; color:#e0e3e9; font-size:13px; }
+    a { color:#e6e9ef; text-decoration-thickness:1px; text-underline-offset:4px; }
+    .social { display:inline-block; margin-top:18px; border:1px solid #626a77; border-radius:999px; padding:10px 17px; text-decoration:none; }
+    footer { text-align:center; color:#777e89; font-size:12px; margin-top:22px; }
+    @media(max-width:520px){ main{padding-top:28px} .card{border-radius:20px} }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="card">
+      <div class="eyebrow">Creator Profile</div>
+      <h1>ALEX J4J</h1>
+      <div class="handle">@alexadiaksa · ALEXADIAKSA</div>
+      <div class="rule"></div>
+      <section>
+        <h2>Tentang</h2>
+        <p>ALEX J4J, dikenal juga dengan nama ALEXADIAKSA dan akun @alexadiaksa, adalah kreator konten TikTok yang berfokus pada dunia Roblox dan aktivitas komunitas Joestar.</p>
+        <a class="social" href="https://www.tiktok.com/@alexadiaksa" target="_blank" rel="noopener noreferrer">Kunjungi TikTok @alexadiaksa ↗</a>
+      </section>
+      <div class="tags" aria-label="Topik">
+        <span class="tag">TikTok Creator</span>
+        <span class="tag">Roblox</span>
+        <span class="tag">Joestar Community</span>
+      </div>
+      <div class="rule"></div>
+      <section>
+        <h2>Nama yang dikenal</h2>
+        <p>ALEX J4J · ALEXADIAKSA · alexadiaksa</p>
+      </section>
+    </article>
+    <footer>Profil informasi ALEX J4J. Halaman ini dikelola secara independen dan bukan halaman terverifikasi oleh TikTok, Roblox, atau Google.</footer>
+  </main>
+</body>
+</html>
